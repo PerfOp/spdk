@@ -19,6 +19,7 @@ DIRS-y += spdk_nvme_discover
 ifneq ($(OS),Windows)
 # TODO - currently disabled on Windows due to lack of support for curses
 DIRS-y += spdk_top
+DIRS-y += dspdk_demo
 endif
 ifeq ($(OS),Linux)
 DIRS-$(CONFIG_VHOST) += vhost
