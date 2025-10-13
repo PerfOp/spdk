@@ -197,7 +197,7 @@ int verify_mtu(uint8_t* packet) {
 
     return 0;
 }
-/*
+
 std::string get_current_data_time() {
     // Example of the very popular RFC 3339 format UTC time
     std::time_t time = std::time({});
@@ -206,7 +206,6 @@ std::string get_current_data_time() {
                   std::gmtime(&time));
     return timeString;
 }
-*/
 
 std::atomic<int> counter(0);
 void timerThread(void *pstats) {
